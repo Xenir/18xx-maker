@@ -435,24 +435,12 @@
   "stock": {
     "type": "2D",
     "display": {
-      "par": {
-        "x": 15,
-        "y": 5
-      },
-      "roundTracker": {
-        "type": "col-reverse",
-        "x": 13,
-        "y": 5
-      },
       "legend": {
         "reverse": true,
         "verticalAlign": "bottom",
         "x": 7,
         "y": 11
       }
-    },
-    "par": {
-      "values": [100, 90, 80, 75, 70, 65]
     },
     "movement": {
       "up": ["Sold out"],
@@ -464,7 +452,6 @@
       [
         {
           "value": 140,
-          "label": 140,
           "arrow": "down"
         },
         145,
@@ -481,15 +468,11 @@
         355,
         395,
         440,
-        {
-          "value": 485,
-          "label": 485
-        }
+        485
       ],
       [
         {
           "value": 110,
-          "label": 110,
           "arrow": "down"
         },
         115,
@@ -498,12 +481,10 @@
         135,
         {
           "value": 145,
-          "label": 145,
           "legend": 2
         },
         {
           "value": 160,
-          "label": 160,
           "legend": 2
         },
         175,
@@ -516,36 +497,30 @@
         385,
         {
           "value": 425,
-          "label": 425,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 85,
-          "label": 85,
           "arrow": "down"
         },
         90,
         95,
         {
           "value": 100,
-          "label": 100,
           "legend": 1
         },
         {
           "value": 110,
-          "label": 110,
           "legend": 1
         },
         {
           "value": 120,
-          "label": 120,
           "legend": 2
         },
         {
           "value": 135,
-          "label": 135,
           "legend": 2
         },
         150,
@@ -558,30 +533,25 @@
         350,
         {
           "value": 385,
-          "label": 385,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 65,
-          "label": 65,
           "arrow": "down"
         },
         70,
         {
           "value": 75,
-          "label": 75,
           "legend": 0
         },
         {
           "value": 80,
-          "label": 80,
           "legend": 1
         },
         {
           "value": 90,
-          "label": 90,
           "legend": 1
         },
         100,
@@ -596,20 +566,17 @@
         290,
         {
           "value": 320,
-          "label": 320,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 50,
-          "label": 50,
           "arrow": "down"
         },
         55,
         {
           "value": 60,
-          "label": 60,
           "legend": 0
         },
         65,
@@ -623,20 +590,17 @@
         185,
         {
           "value": 205,
-          "label": 205,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 40,
-          "label": 40,
           "arrow": "down"
         },
         45,
         {
           "value": 50,
-          "label": 50,
           "legend": 0
         },
         55,
@@ -647,20 +611,17 @@
         115,
         {
           "value": 130,
-          "label": 130,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 30,
-          "label": 30,
           "arrow": "down"
         },
         35,
         {
           "value": 40,
-          "label": 40,
           "legend": 0
         },
         45,
@@ -669,14 +630,12 @@
         75,
         {
           "value": 85,
-          "label": 85,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 25,
-          "label": 25,
           "arrow": "down"
         },
         30,
@@ -686,14 +645,12 @@
         55,
         {
           "value": 65,
-          "label": 65,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 20,
-          "label": 20,
           "arrow": "down"
         },
         25,
@@ -702,14 +659,12 @@
         40,
         {
           "value": 45,
-          "label": 45,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 15,
-          "label": 15,
           "arrow": "down"
         },
         20,
@@ -718,15 +673,14 @@
         35,
         {
           "value": 40,
-          "label": 40,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 10,
-          "label": 10,
-          "legend": 3,
+          "color": "red",
+          "labelColor": "white",
           "arrow": "down"
         },
         15,
@@ -734,55 +688,53 @@
         25,
         {
           "value": 30,
-          "label": 30,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 10,
-          "label": 10,
-          "legend": 3,
+          "color": "red",
+          "labelColor": "white",
           "arrow": "down"
         },
         {
           "value": 10,
-          "label": 10,
-          "legend": 3
+          "color": "red",
+          "labelColor": "white"
         },
         15,
         20,
         {
           "value": 20,
-          "label": 20,
           "arrow": "up"
         }
       ],
       [
         {
           "value": 10,
-          "label": 10,
-          "legend": 3
+          "color": "red",
+          "labelColor": "white"
         },
         {
           "value": 10,
-          "label": 10,
-          "legend": 3
+          "color": "red",
+          "labelColor": "white"
         },
         {
           "value": 10,
-          "label": 10,
-          "legend": 3
+          "color": "red",
+          "labelColor": "white"
         },
         {
           "value": 15,
-          "label": 15,
-          "legend": 3
+          "color": "red",
+          "labelColor": "white"
         },
         {
           "value": 15,
-          "label": 15,
-          "legend": 3,
+          "color": "red",
+          "labelColor": "white",
           "arrow": "up"
         }
       ]
