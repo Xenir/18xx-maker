@@ -322,7 +322,7 @@
     "display": {
       "par": {
         "x": 15,
-        "y": 5
+        "y": 4.4
       },
       "roundTracker": {
         "type": "col-reverse",
