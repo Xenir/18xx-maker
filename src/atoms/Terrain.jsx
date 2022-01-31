@@ -42,7 +42,6 @@ const Terrain = ({ type, size, cost, fontFamily, fontSize, color }) => {
       scale = 2;
       break;
     default:
-      scale = 1.5;
       break;
   }
 
