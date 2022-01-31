@@ -8,7 +8,7 @@ import Input from "./Input";
 import File from "../util/File";
 
 import defaultConfig from "../defaults.json";
-import schema from "@18xx-maker/schemas/schemas/config.schema.json";
+import schema from "./../schemas/config.schema.json";
 
 import chain from "ramda/src/chain";
 import compose from "ramda/src/compose";
@@ -157,10 +157,12 @@ const Config = () => {
                description="Draw city names straight instead of curved along the city. None of the games included with this tool are meant to be drawn this way so layout issues might be present." />
         <Input name="plainMapCompanies" label="Plain Map Company Spaces"
                description="This sets all home/destination/token spots on maps to be empty white cities with black company text instead of colored or using logos." />
-        <Input name="maps.roundTracker" label="Display Map Round Tracker"
-               description="Whether or not to show the round tracker on maps. Requires the game file to specify the location." />
+        <Input name="maps.market" label="Display Map Market"
+               description="Whether or not to show the market on the map. Requires the game file to specify the location." />
         <Input name="maps.players" label="Display Map Players Table"
                description="Whether or not to show the player information table on maps. This includes bank and certificate limit information. Requires the game file to specify the location." />
+        <Input name="maps.roundTracker" label="Display Map Round Tracker"
+               description="Whether or not to show the round tracker on maps. Requires the game file to specify the location." />
         {/* This option isn't working yet, will add later */}
         {/* <Checkbox name="plainMapDestinations" label="Plain Map Destination Spaces" */}
         {/*           description="This sets all destination spots on maps to be empty white cities with black company text:" /> */}
@@ -192,6 +194,10 @@ const Config = () => {
                description="This determines the default width of one stock market cell."/>
         <Input name="stock.cell.height" label="Cell Height" dimension={true}
                description="This determines the default height of one stock market cell."/>
+        <Input name="stock.value" label="Value Location"
+               description="This determines if the value of a cell is drawn at the top of borrom."/>
+        <Input name="stock.arrows" label="Arrow Location"
+               description="This determines if the arrows in a cell are positioned at the top, middle or bottom."/>
         <Input name="stock.column" label="Column Height"
                description="This determines how many cells make up a 1D market column height. The default is 4. Decimals are allowed."/>
         <Input name="stock.diag" label="Diag Height"

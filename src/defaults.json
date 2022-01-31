@@ -35,7 +35,8 @@
   "overrideSelection": [],
   "maps": {
     "players": true,
-    "roundTracker": true
+    "roundTracker": true,
+    "market": true
   },
   "plainMapCompanies": false,
   "straightCityNames": false,
@@ -94,6 +95,8 @@
       "width": 70,
       "height": 85
     },
+    "value": "top",
+    "arrows": "bottom",
     "column": 4,
     "diag": 2,
     "par": 4,
