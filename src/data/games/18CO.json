@@ -408,7 +408,7 @@
     },
     {
       "name": "SR",
-      "color": "gray"
+      "color": "white"
     }
   ],
   "turns": [
@@ -481,11 +481,13 @@
         135,
         {
           "value": 145,
-          "legend": 2
+          "color": "xxpaper_dark_blue",
+          "labelColor": "white"
         },
         {
           "value": 160,
-          "legend": 2
+          "color": "xxpaper_dark_blue",
+          "labelColor": "white"
         },
         175,
         195,
@@ -509,19 +511,22 @@
         95,
         {
           "value": 100,
-          "legend": 1
+          "color": "xxpaper_purple"
         },
         {
           "value": 110,
-          "legend": 1
+          "color": "xxpaper_purple",
+          "subLabel": "B"
         },
         {
           "value": 120,
-          "legend": 2
+          "color": "xxpaper_dark_blue",
+          "labelColor": "white"
         },
         {
           "value": 135,
-          "legend": 2
+          "color": "xxpaper_dark_blue",
+          "labelColor": "white"
         },
         150,
         170,
@@ -544,15 +549,15 @@
         70,
         {
           "value": 75,
-          "legend": 0
+          "color": "xxpaper_blue"
         },
         {
           "value": 80,
-          "legend": 1
+          "color": "xxpaper_purple"
         },
         {
           "value": 90,
-          "legend": 1
+          "color": "xxpaper_purple"
         },
         100,
         115,
@@ -577,7 +582,7 @@
         55,
         {
           "value": 60,
-          "legend": 0
+          "color": "xxpaper_blue"
         },
         65,
         75,
@@ -601,7 +606,7 @@
         45,
         {
           "value": 50,
-          "legend": 0
+          "color": "xxpaper_blue"
         },
         55,
         65,
@@ -622,7 +627,7 @@
         35,
         {
           "value": 40,
-          "legend": 0
+          "color": "xxpaper_blue"
         },
         45,
         55,
