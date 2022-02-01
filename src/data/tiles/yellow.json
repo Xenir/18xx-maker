@@ -78,7 +78,9 @@
     "color": "yellow",
     "values": [
       {
-        "value": 10
+        "value": 10,
+        "x": 0,
+        "y": 0
       }
     ],
     "towns": [
