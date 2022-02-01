@@ -448,6 +448,23 @@
       "left": ["Revenue withheld"],
       "right": ["Revenue paid out"]
     },
+    "ledges": [
+      {
+        "color": "red",
+        "border": true,
+        "coords": ["2 3", "3 3", "3 7", "2 7", "2 3"]
+      },
+      {
+        "color": "red",
+        "border": true,
+        "coords": ["3 2", "5 2", "5 4", "3 4", "3 2"]
+      },
+      {
+        "color": "red",
+        "border": true,
+        "coords": ["5 1", "7 1", "7 3", "5 3", "5 1"]
+      }
+    ],
     "market": [
       [
         {
@@ -481,13 +498,13 @@
         135,
         {
           "value": 145,
-          "color": "xxpaper_dark_blue",
-          "labelColor": "white"
+          "par": true,
+          "subLabel": "A"
         },
         {
           "value": 160,
-          "color": "xxpaper_dark_blue",
-          "labelColor": "white"
+          "par": true,
+          "subLabel": "A"
         },
         175,
         195,
@@ -511,22 +528,23 @@
         95,
         {
           "value": 100,
-          "color": "xxpaper_purple"
+          "par": true,
+          "subLabel": "B"
         },
         {
           "value": 110,
-          "color": "xxpaper_purple",
+          "par": true,
           "subLabel": "B"
         },
         {
           "value": 120,
-          "color": "xxpaper_dark_blue",
-          "labelColor": "white"
+          "par": true,
+          "subLabel": "A"
         },
         {
           "value": 135,
-          "color": "xxpaper_dark_blue",
-          "labelColor": "white"
+          "par": true,
+          "subLabel": "A"
         },
         150,
         170,
@@ -549,15 +567,18 @@
         70,
         {
           "value": 75,
-          "color": "xxpaper_blue"
+          "par": true,
+          "subLabel": "C"
         },
         {
           "value": 80,
-          "color": "xxpaper_purple"
+          "par": true,
+          "subLabel": "B"
         },
         {
           "value": 90,
-          "color": "xxpaper_purple"
+          "par": true,
+          "subLabel": "B"
         },
         100,
         115,
@@ -582,7 +603,8 @@
         55,
         {
           "value": 60,
-          "color": "xxpaper_blue"
+          "par": true,
+          "subLabel": "C"
         },
         65,
         75,
@@ -606,7 +628,8 @@
         45,
         {
           "value": 50,
-          "color": "xxpaper_blue"
+          "par": true,
+          "subLabel": "C"
         },
         55,
         65,
@@ -627,7 +650,8 @@
         35,
         {
           "value": 40,
-          "color": "xxpaper_blue"
+          "par": true,
+          "subLabel": "C"
         },
         45,
         55,
