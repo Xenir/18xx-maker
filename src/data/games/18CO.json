@@ -887,11 +887,11 @@
           "side": 2
         },
         {
+          "type": "sharp",
           "side": 3
         },
         {
-          "type": "sharp",
-          "side": 4
+          "side": 5
         },
         {
           "side": 6
@@ -899,12 +899,13 @@
       ],
       "cities": [
         {
-          "angle": 210,
+          "angle": 150,
           "percent": 0.7,
           "size": 1
         },
         {
-          "angle": 30,
+          "rotation": 60,
+          "angle": 330,
           "percent": 0.32,
           "size": 3
         }
@@ -912,15 +913,91 @@
       "values": [
         {
           "value": 50,
-          "angle": 270,
+          "angle": 210,
           "percent": 0.8
         }
       ],
       "labels": [
         {
           "label": "D",
-          "angle": 150,
+          "angle": 90,
           "percent": 0.8
+        }
+      ]
+    },
+    "co3": {
+      "color": "brown",
+      "rotations": 1,
+      "values": [
+        {
+          "angle": 270,
+          "percent": 0.915,
+          "value": 70
+        }
+      ],
+      "labels": [
+        {
+          "angle": 90,
+          "percent": 0.9,
+          "label": "D"
+        }
+      ],
+      "cities": [
+        {
+          "size": 4
+        }
+      ],
+      "track": [
+        {
+          "side": 1
+        },
+        {
+          "side": 2
+        },
+        {
+          "side": 3
+        },
+        {
+          "side": 4
+        },
+        {
+          "side": 5
+        },
+        {
+          "side": 6
+        }
+      ]
+    },
+    "co4": {
+      "quantity": 3,
+      "color": "brown",
+      "values": [
+        {
+          "angle": 210,
+          "percent": 0.8,
+          "value": 50
+        }
+      ],
+      "cities": [
+        {
+          "size": 2
+        }
+      ],
+      "track": [
+        {
+          "side": 1
+        },
+        {
+          "side": 2
+        },
+        {
+          "side": 3
+        },
+        {
+          "side": 4
+        },
+        {
+          "side": 5
         }
       ]
     },
@@ -960,6 +1037,87 @@
           "label": "C",
           "angle": 120,
           "percent": 0.8
+        }
+      ]
+    },
+    "co6": {
+      "color": "green",
+      "track": [
+        {
+          "side": 1
+        },
+        {
+          "side": 2
+        },
+        {
+          "side": 4
+        },
+        {
+          "side": 5
+        },
+        {
+          "side": 6
+        }
+      ],
+      "cities": [
+        {
+          "size": 2
+        }
+      ],
+      "values": [
+        {
+          "angle": 210,
+          "percent": 0.8,
+          "value": 40
+        }
+      ],
+      "labels": [
+        {
+          "label": "C",
+          "angle": 150,
+          "percent": 0.8
+        }
+      ]
+    },
+    "co7": {
+      "color": "brown",
+      "values": [
+        {
+          "angle": 210,
+          "percent": 0.8,
+          "value": 60
+        }
+      ],
+      "labels": [
+        {
+          "label": "C",
+          "angle": 90,
+          "percent": 0.8
+        }
+      ],
+      "cities": [
+        {
+          "size": 3
+        }
+      ],
+      "track": [
+        {
+          "side": 1
+        },
+        {
+          "side": 2
+        },
+        {
+          "side": 3
+        },
+        {
+          "side": 4
+        },
+        {
+          "side": 5
+        },
+        {
+          "side": 6
         }
       ]
     },
