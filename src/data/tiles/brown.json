@@ -282,15 +282,15 @@
     "track": [
       {
         "type": "gentle",
-        "side": 1
+        "side": 6
+      },
+      {
+        "type": "sharp",
+        "side": 6
       },
       {
         "type": "sharp",
         "side": 1
-      },
-      {
-        "type": "sharp",
-        "side": 2
       }
     ]
   },
