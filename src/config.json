@@ -13,11 +13,11 @@
   "theme": "galatolol",
   "companiesTheme": "galatolol",
   "tiles": {
-    "id": "right",
     "layout": "offset",
     "mapWidth": 156
   },
   "stock": {
+    "value": "bottom",
     "display": {
       "legend": false
     }
