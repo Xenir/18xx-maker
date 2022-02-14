@@ -9679,6 +9679,38 @@
       }
     ]
   },
+  "914": {
+    "color": "green",
+    "values": [
+      {
+        "angle": 75,
+        "percent": 0.6,
+        "value": 20
+      }
+    ],
+    "cities": [
+      {
+        "angle": 0,
+        "percent": 0.5
+      },
+      {
+        "angle": 150,
+        "percent": 0.5
+      }
+    ],
+    "track": [
+      {
+        "type": "gentle",
+        "gauge": "narrow",
+        "side": 5
+      },
+      {
+        "type": "sharp",
+        "gauge": "narrow",
+        "side": 3
+      }
+    ]
+  },
   "957": {
     "color": "green",
     "track": [
