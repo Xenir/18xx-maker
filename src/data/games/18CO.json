@@ -1795,24 +1795,18 @@
         "mediumCities": [
           {
             "name": {
-              "name": "Boulder"
+              "name": "Boulder",
+              "reverse": true
             },
-            "angle": 60,
+            "angle": 150,
             "percent": 0.5
-          }
-        ],
-        "icons": [
-          {
-            "angle": 180,
-            "percent": 0.667,
-            "type": "coal"
           }
         ],
         "terrain": [
           {
             "cost": 40,
             "angle": 300,
-            "percent": 0.5,
+            "percent": 0.6,
             "type": "mountain",
             "size": "medium"
           }
