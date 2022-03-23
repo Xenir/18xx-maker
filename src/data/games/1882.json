@@ -687,7 +687,7 @@
         "centerTowns": [
           {
             "name": {
-              "name": ""
+              "name": "Elkwater"
             }
           }
         ],
@@ -728,7 +728,7 @@
         "centerTowns": [
           {
             "name": {
-              "name": ""
+              "name": "Wilkie"
             }
           }
         ],
@@ -976,11 +976,18 @@
         "hexes": ["H6"],
         "centerTowns": [
           {
-            "angle": 120,
+            "name": {
+              "name": "Rosthern"
+            },
+            "angle": 90,
             "percent": 0.4
           },
           {
-            "angle": -60,
+            "name": {
+              "name": "Melfort",
+              "reverse": true
+            },
+            "angle": 270,
             "percent": 0.4
           }
         ]
@@ -1077,11 +1084,18 @@
       {
         "centerTowns": [
           {
-            "angle": 120,
+            "name": {
+              "name": "Mossbank"
+            },
+            "angle": 90,
             "percent": 0.4
           },
           {
-            "angle": -60,
+            "name": {
+              "name": "Rouleau",
+              "reverse": true
+            },
+            "angle": 270,
             "percent": 0.4
           }
         ],
@@ -1248,11 +1262,18 @@
       {
         "centerTowns": [
           {
-            "angle": 120,
+            "name": {
+              "name": "Fort Qu'Apelle"
+            },
+            "angle": 90,
             "percent": 0.4
           },
           {
-            "angle": -60,
+            "name": {
+              "name": "Melville",
+              "reverse": true
+            },
+            "angle": 270,
             "percent": 0.4
           }
         ],
@@ -1387,7 +1408,7 @@
         "centerTowns": [
           {
             "name": {
-              "name": ""
+              "name": "Carlyle"
             }
           }
         ],
