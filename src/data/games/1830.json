@@ -1749,14 +1749,14 @@
           {
             "x": -30,
             "name": {
-              "name": "Akron",
-              "reverse": true
+              "name": "Akron"
             }
           },
           {
             "x": 30,
             "name": {
-              "name": "Canton"
+              "name": "Canton",
+              "reverse": true
             }
           }
         ],
@@ -1768,14 +1768,14 @@
           {
             "x": -30,
             "name": {
-              "name": "Reading",
-              "reverse": true
+              "name": "Reading"
             }
           },
           {
             "x": 30,
             "name": {
-              "name": "Allentown"
+              "name": "Allentown",
+              "reverse": true
             }
           }
         ],
@@ -1787,14 +1787,14 @@
           {
             "x": -30,
             "name": {
-              "name": "New Haven",
-              "reverse": true
+              "name": "New Haven"
             }
           },
           {
             "x": 30,
             "name": {
-              "name": "Hartford"
+              "name": "Hartford",
+              "reverse": true
             }
           }
         ],
