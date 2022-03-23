@@ -1191,8 +1191,15 @@
             "percent": 0.55,
             "name": {
               "name": "Buffalo"
-            },
-            "companies": ["ERIE"]
+            }
+          }
+        ],
+        "tokens": [
+          {
+            "company": "ERIE",
+            "width": 20,
+            "angle": 180,
+            "percent": 0.6
           }
         ],
         "hexes": ["E11"]
