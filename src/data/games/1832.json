@@ -1277,7 +1277,8 @@
         "terrain": [
           {
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1295,7 +1296,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1305,7 +1307,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1370,7 +1373,8 @@
         "terrain": [
           {
             "cost": 70,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1454,7 +1458,8 @@
             "angle": 0,
             "percent": 0.6,
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1480,7 +1485,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1500,7 +1506,8 @@
             "angle": 0,
             "percent": 0.7,
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1510,7 +1517,8 @@
         "terrain": [
           {
             "cost": 80,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1520,7 +1528,8 @@
         "terrain": [
           {
             "cost": 70,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1528,15 +1537,13 @@
         "color": "plain",
         "centerTowns": [
           {
-            "x": -20,
-            "y": -15,
+            "x": -30,
             "name": {
               "name": "Winston Salem"
             }
           },
           {
             "x": 30,
-            "y": 15,
             "name": {
               "name": "Greensboro",
               "reverse": true
@@ -1567,7 +1574,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 40
+            "cost": 40,
+            "size": "medium"
           }
         ],
         "centerTowns": [
@@ -1587,7 +1595,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1597,7 +1606,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 40
+            "cost": 40,
+            "size": "medium"
           }
         ],
         "mediumCities": [
@@ -1617,7 +1627,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1629,7 +1640,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1684,7 +1696,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1696,7 +1709,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1708,7 +1722,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1720,7 +1735,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1769,7 +1785,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1800,7 +1817,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1872,7 +1890,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 40
+            "cost": 40,
+            "size": "medium"
           }
         ],
         "mediumCities": [
@@ -1900,7 +1919,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1957,7 +1977,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1967,7 +1988,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "icons": [
@@ -1995,7 +2017,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2047,7 +2070,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "icons": [
@@ -2124,7 +2148,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2193,7 +2218,8 @@
           {
             "type": "water",
             "percent": 0.667,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "centerTowns": [
@@ -2213,7 +2239,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2277,7 +2304,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2289,7 +2317,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2305,7 +2334,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2317,7 +2347,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2340,7 +2371,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2366,7 +2398,8 @@
             "angle": 0,
             "percent": 0.75,
             "cost": 40,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2374,15 +2407,13 @@
         "color": "plain",
         "centerTowns": [
           {
-            "x": -20,
-            "y": -15,
+            "x": -30,
             "name": {
               "name": "Lakeland"
             }
           },
           {
             "x": 30,
-            "y": 15,
             "name": {
               "name": "Winter Haven",
               "reverse": true
@@ -2409,7 +2440,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 80,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -2421,7 +2453,8 @@
             "angle": 0,
             "percent": 0,
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
