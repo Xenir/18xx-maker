@@ -808,11 +808,6 @@
       "x": 1230,
       "y": 1270
     },
-    "roundTracker": {
-      "type": "row",
-      "x": 40,
-      "y": 250
-    },
     "hexes": [
       {
         "color": "offboard",
