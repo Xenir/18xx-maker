@@ -526,7 +526,6 @@
           }
         ],
         "offBoardRevenue": {
-          "angle": 15,
           "name": {
             "name": "Western Canada"
           },
@@ -1316,7 +1315,6 @@
         "color": "offboard",
         "hexes": ["K15"],
         "offBoardRevenue": {
-          "percent": 0.2735,
           "name": {
             "name": "USA"
           },
@@ -1447,7 +1445,6 @@
         "color": "offboard",
         "hexes": ["M9"],
         "offBoardRevenue": {
-          "angle": -30,
           "name": {
             "name": "Eastern Canada"
           },

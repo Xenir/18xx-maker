@@ -554,9 +554,7 @@
         "cities": [
           {
             "name": {
-              "name": "Brocken",
-              "reverse": true,
-              "offset": 33.33
+              "name": "Brocken"
             }
           }
         ],

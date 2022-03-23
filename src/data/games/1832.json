@@ -1242,8 +1242,6 @@
           "name": {
             "name": "Kansas City"
           },
-          "angle": 90,
-          "percent": 0.2,
           "revenues": [
             {
               "color": "yellow",
