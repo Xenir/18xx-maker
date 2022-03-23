@@ -948,8 +948,8 @@
         "labels": [
           {
             "label": "C",
-            "angle": 110,
-            "percent": 0.7
+            "angle": 90,
+            "percent": 0.75
           }
         ],
         "cities": [
@@ -986,7 +986,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1057,7 +1058,7 @@
           {
             "label": "R",
             "angle": 180,
-            "percent": 0.667
+            "percent": 0.75
           }
         ],
         "track": [
@@ -1085,7 +1086,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ]
       },
@@ -1221,7 +1223,7 @@
         "labels": [
           {
             "angle": 270,
-            "percent": 0.667,
+            "percent": 0.75,
             "label": "N"
           }
         ],
@@ -1271,7 +1273,8 @@
             "type": "mountain",
             "angle": 270,
             "percent": 0.4,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "hexes": ["K5"]
@@ -1304,7 +1307,8 @@
         "terrain": [
           {
             "cost": 60,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1313,15 +1317,14 @@
         "cities": [
           {
             "name": {
-              "name": "Brading",
-              "reverse": true
+              "name": "Brading"
             }
           }
         ],
         "labels": [
           {
-            "angle": 180,
-            "percent": 0.667,
+            "angle": 90,
+            "percent": 0.75,
             "label": "B"
           }
         ],
@@ -1355,7 +1358,8 @@
             "type": "mountain",
             "angle": 270,
             "percent": 0.4,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "hexes": ["C7"]
@@ -1376,7 +1380,8 @@
             "type": "mountain",
             "angle": 270,
             "percent": 0.4,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "hexes": ["H10"]
@@ -1397,7 +1402,8 @@
             "type": "mountain",
             "angle": 270,
             "percent": 0.4,
-            "cost": 60
+            "cost": 60,
+            "size": "medium"
           }
         ],
         "hexes": ["H12"]
@@ -1414,7 +1420,7 @@
         "labels": [
           {
             "angle": 210,
-            "percent": 0.667,
+            "percent": 0.75,
             "label": "M"
           }
         ],
@@ -1473,15 +1479,14 @@
         "labels": [
           {
             "label": "B",
-            "angle": 180,
-            "percent": 0.667
+            "angle": 90,
+            "percent": 0.75
           }
         ],
         "cities": [
           {
             "name": {
-              "name": "Shorwell",
-              "reverse": true
+              "name": "Shorwell"
             },
             "companies": ["VYSC"]
           }
@@ -1493,15 +1498,14 @@
         "labels": [
           {
             "label": "B",
-            "angle": 180,
-            "percent": 0.667
+            "angle": 90,
+            "percent": 0.75
           }
         ],
         "cities": [
           {
             "name": {
-              "name": "Godshill",
-              "reverse": true
+              "name": "Godshill"
             },
             "companies": ["NGSL"]
           }
