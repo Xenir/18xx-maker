@@ -1638,7 +1638,7 @@
           {
             "type": "mountain",
             "cost": 40,
-            "size": "large"
+            "size": "medium"
           }
         ],
         "hexes": [
