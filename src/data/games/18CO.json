@@ -1901,7 +1901,7 @@
         ],
         "labels": {
           "angle": 270,
-          "percent": 0.7,
+          "percent": 0.75,
           "label": "D"
         },
         "names": [
@@ -2042,8 +2042,8 @@
           {
             "label": "C",
             "size": 25,
-            "angle": 270,
-            "percent": 0.6
+            "angle": 240,
+            "percent": 0.75
           }
         ],
         "values": [
