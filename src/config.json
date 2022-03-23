@@ -17,7 +17,6 @@
     "mapWidth": 156
   },
   "stock": {
-    "value": "bottom",
     "display": {
       "legend": false
     }

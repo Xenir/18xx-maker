@@ -169,9 +169,14 @@ const Cell = ({ cell, par, game, config, data }) => {
             let text_anchor = "start";
             let text_baseline = "hanging"
             let sub_x = width / 2;
-            let sub_y = height - 5;
             let sub_anchor = "middle";
-            let sub_baseline = "baseline"
+            if ("subLabelLocation" in cell && cell.subLabelLocation === "corner") {
+              sub_x = width - 5;
+              sub_anchor = "end";
+            }
+            let sub_y = height - 5;
+            let sub_baseline = "baseline";
+            let sub_text_size = "subLabelSize" in cell ? cell.subLabelSize : 25;
 
             if (config.stock.value === "bottom") {
               // Swap the x/y for sub and text
@@ -257,7 +262,7 @@ const Cell = ({ cell, par, game, config, data }) => {
                     fill={labelColor}
                     fontFamily="display"
                     fontStyle="bold"
-                    fontSize="25"
+                    fontSize={sub_text_size}
                     textAnchor={sub_anchor}
                     dominantBaseline={sub_baseline}
                     x={sub_x}

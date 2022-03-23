@@ -26,12 +26,14 @@ const CenterTown = ({ border, borderWidth, name, color, outlineColor, bgColor, w
       );
     } else {
       let nameNode = null;
-  
+
       if (name) {
         nameNode = (
           <Name
             bgColor={bgColor}
             {...name}
+            rotation={(name.rotation || 0)}
+            doRotation={true}
             y={name.y || (name.reverse ? 18 : -18) * scale}
           />
         );
@@ -77,6 +79,8 @@ const CenterTown = ({ border, borderWidth, name, color, outlineColor, bgColor, w
           <Name
             bgColor={bgColor}
             {...name}
+            rotation={(name.rotation || 0)}
+            doRotation={true}
             y={name.y || (name.reverse ? 20 : -20)}
           />
         );
