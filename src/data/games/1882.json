@@ -624,8 +624,8 @@
         ],
         "values": [
           {
-            "angle": -30,
-            "percent": 0.75,
+            "angle": 90,
+            "percent": 0.2,
             "value": 40
           }
         ]
@@ -895,8 +895,8 @@
         ],
         "values": [
           {
-            "angle": -30,
-            "percent": 0.75,
+            "angle": 0,
+            "percent": 0.55,
             "value": 30
           }
         ]
@@ -1043,8 +1043,8 @@
         ],
         "values": [
           {
-            "angle": 90,
-            "percent": 0.7,
+            "angle": 120,
+            "percent": 0.4,
             "value": 10
           }
         ]
@@ -1203,8 +1203,8 @@
         ],
         "values": [
           {
-            "angle": -60,
-            "percent": 0.7,
+            "angle": 240,
+            "percent": 0.1,
             "value": 10
           }
         ]
@@ -1416,8 +1416,8 @@
         ],
         "values": [
           {
-            "angle": 210,
-            "percent": 0.7,
+            "angle": 330,
+            "percent": 0.1,
             "value": 10
           }
         ]
@@ -1470,7 +1470,7 @@
         "values": [
           {
             "angle": 30,
-            "percent": 0.7,
+            "percent": 0.65,
             "value": 20
           }
         ]

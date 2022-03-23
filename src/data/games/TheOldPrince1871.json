@@ -1463,8 +1463,8 @@
         ],
         "values": [
           {
-            "angle": 90,
-            "percent": 0.8,
+            "angle": 330,
+            "percent": 0.1,
             "value": 10
           }
         ]
@@ -1731,8 +1731,8 @@
         "values": [
           {
             "value": 10,
-            "angle": 120,
-            "percent": 0.75
+            "angle": 300,
+            "percent": 0.4
           }
         ],
         "hexes": ["I19"]
@@ -2009,9 +2009,9 @@
         ],
         "values": [
           {
-            "percent": 0.75,
+            "percent": 0.4,
             "value": 20,
-            "angle": 240
+            "angle": 60
           }
         ]
       },
@@ -2038,9 +2038,9 @@
         ],
         "values": [
           {
-            "percent": 0.75,
+            "percent": 0.4,
             "value": 20,
-            "angle": 0
+            "angle": 180
           }
         ]
       },
@@ -2563,7 +2563,7 @@
         "values": [
           {
             "value": 20,
-            "angle": 150,
+            "angle": 210,
             "percent": 0.65
           }
         ],
