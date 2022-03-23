@@ -933,7 +933,8 @@
             "type": "water",
             "angle": 300,
             "percent": 0.5,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "hexes": ["F4"]
@@ -955,7 +956,8 @@
             "type": "water",
             "angle": 300,
             "percent": 0.5,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "hexes": ["J14"]
@@ -977,7 +979,8 @@
             "type": "water",
             "angle": 300,
             "percent": 0.5,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "hexes": ["F22"]
@@ -989,7 +992,8 @@
             "type": "water",
             "angle": 180,
             "percent": 0.6,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "labels": [
@@ -1023,7 +1027,8 @@
             "type": "water",
             "angle": 180,
             "percent": 0.6,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "labels": [
@@ -1228,7 +1233,15 @@
       },
       {
         "color": "plain",
-        "hexes": ["I13"]
+        "hexes": ["I13"],
+        "names": [
+          {
+            "name": "B&O",
+            "angle": 285,
+            "percent": 0.77,
+            "fontSize": 13
+          }
+        ]
       },
       {
         "color": "gray",
@@ -1292,7 +1305,8 @@
           {
             "type": "mountain",
             "cost": 120,
-            "percent": 0.333
+            "percent": 0.333,
+            "size": "medium"
           }
         ],
         "companies": [
@@ -1309,18 +1323,17 @@
         "labels": [
           {
             "label": "B",
-            "angle": 150,
-            "percent": 0.7
+            "angle": 60,
+            "percent": 0.75
           }
         ],
         "companies": [
           {
-            "label": "B&O",
+            "label": " ",
             "angle": 90,
             "percent": 1.35,
             "bottom": false,
-            "right": 35,
-            "color": "blue"
+            "right": 35
           }
         ],
         "values": [
@@ -1390,7 +1403,8 @@
             "type": "mountain",
             "cost": 120,
             "percent": 0.5,
-            "angle": 180
+            "angle": 180,
+            "size": "medium"
           }
         ],
         "cities": [
@@ -1537,8 +1551,8 @@
         "labels": [
           {
             "label": "NY",
-            "angle": 140,
-            "percent": 0.5
+            "angle": 130,
+            "percent": 0.75
           }
         ],
         "terrain": [
@@ -1546,7 +1560,8 @@
             "type": "water",
             "angle": 310,
             "percent": 0.7,
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "track": [
@@ -1641,7 +1656,7 @@
         "labels": [
           {
             "angle": 150,
-            "percent": 0.7,
+            "percent": 0.75,
             "label": "B"
           }
         ],
@@ -1839,7 +1854,8 @@
         "terrain": [
           {
             "type": "water",
-            "cost": 80
+            "cost": 80,
+            "size": "medium"
           }
         ],
         "hexes": ["D6", "I17", "B18", "C19"]
@@ -1849,7 +1865,8 @@
         "terrain": [
           {
             "type": "mountain",
-            "cost": 120
+            "cost": 120,
+            "size": "medium"
           }
         ],
         "hexes": ["C17", "C21", "D22", "E17", "E21", "G13", "I11", "J10", "J12"]
