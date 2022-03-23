@@ -208,7 +208,7 @@
     },
     {
       "name": "Louisville & Nashville Railroad",
-      "abbrev": "NW",
+      "abbrev": "LN",
       "logo": "1832/LN",
       "color": "blue"
     },
@@ -1177,15 +1177,6 @@
     "190": ["191"]
   },
   "map": {
-    "players": {
-      "x": 90,
-      "y": 1380
-    },
-    "roundTracker": {
-      "type": "row",
-      "x": 220,
-      "y": 1675
-    },
     "hexes": [
       {
         "color": "offboard",
@@ -1408,7 +1399,11 @@
           {
             "angle": 60,
             "percent": 0.6,
-            "companies": ["NW"]
+            "companies": ["NW"],
+            "name": {
+              "name": "Norfolk",
+              "offset": 55
+            }
           }
         ],
         "track": [
@@ -1425,11 +1420,8 @@
           }
         ],
         "offBoardRevenue": {
-          "angle": 240,
-          "percent": 0.3,
-          "name": {
-            "name": "Norfolk"
-          },
+          "angle": 180,
+          "percent": 0.4,
           "revenues": [
             {
               "color": "yellow",
@@ -1477,7 +1469,7 @@
             "name": {
               "name": "Nashville"
             },
-            "companies": ["NW"]
+            "companies": ["LN"]
           }
         ],
         "hexes": ["C7"]
@@ -1845,13 +1837,17 @@
             "value": 20
           }
         ],
+        "names": [
+          {
+            "name": "Atlanta",
+            "angle": 80,
+            "percent": 0.2
+          }
+        ],
         "cities": [
           {
             "angle": 30,
             "percent": 0.5,
-            "name": {
-              "name": "Atlanta"
-            },
             "companies": ["AWP"]
           },
           {
@@ -2434,18 +2430,15 @@
         "cities": [
           {
             "name": {
-              "name": "",
-              "offset": 75
+              "name": "Miami",
+              "reverse": true
             },
             "companies": ["K.West"]
           }
         ],
         "offBoardRevenue": {
           "angle": 0,
-          "percent": 0.8,
-          "name": {
-            "name": "Miami"
-          },
+          "percent": 0.7,
           "revenues": [
             {
               "color": "yellow",
@@ -2464,7 +2457,7 @@
         "icons": [
           {
             "type": "port",
-            "angle": 300,
+            "angle": 240,
             "percent": 0.75
           }
         ],
