@@ -455,7 +455,8 @@
         "terrain": [
           {
             "cost": 50,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -648,7 +649,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -856,7 +858,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -893,7 +896,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -959,7 +963,8 @@
             "cost": 50,
             "angle": 60,
             "percent": 0.775,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -989,7 +994,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1018,7 +1024,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1201,7 +1208,8 @@
             "cost": 50,
             "angle": 180,
             "percent": 0.75,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1238,7 +1246,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1268,7 +1277,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1298,7 +1308,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1308,7 +1319,8 @@
         "terrain": [
           {
             "cost": 100,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1318,7 +1330,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1340,7 +1353,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1488,7 +1502,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1537,7 +1552,8 @@
           {
             "percent": 0.75,
             "cost": 50,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1594,7 +1610,8 @@
             "angle": 150,
             "percent": 0.7,
             "cost": 50,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1616,7 +1633,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1682,7 +1700,8 @@
             "angle": 60,
             "percent": 0.775,
             "cost": 50,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1837,7 +1856,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1908,7 +1928,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.7,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1986,7 +2007,8 @@
         "terrain": [
           {
             "cost": 100,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -1996,7 +2018,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2018,7 +2041,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2040,7 +2064,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2062,7 +2087,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2072,7 +2098,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2180,7 +2207,8 @@
             "cost": 100,
             "angle": 90,
             "percent": 0.3333,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2190,7 +2218,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2219,7 +2248,8 @@
             "cost": 100,
             "angle": 60,
             "percent": 0.3333,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2270,7 +2300,8 @@
         "terrain": [
           {
             "cost": 100,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2334,7 +2365,8 @@
             "cost": 50,
             "angle": 240,
             "percent": 0.7,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2344,7 +2376,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2385,7 +2418,8 @@
             "cost": 100,
             "angle": 240,
             "percent": 0.775,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2414,7 +2448,8 @@
             "angle": 330,
             "percent": 0.3333,
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2613,7 +2648,8 @@
             "cost": 150,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2623,7 +2659,8 @@
         "terrain": [
           {
             "cost": 150,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2653,7 +2690,8 @@
             "cost": 50,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
@@ -2683,7 +2721,8 @@
             "cost": 100,
             "angle": 300,
             "percent": 0.5,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ]
       },
