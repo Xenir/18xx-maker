@@ -865,14 +865,16 @@
         {
           "value": 30,
           "angle": 210,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "label": "D",
-          "angle": 105,
-          "percent": 0.85
+          "angle": 100,
+          "percent": 0.85,
+          "rotation": 30
         }
       ]
     },
@@ -913,14 +915,16 @@
         {
           "value": 50,
           "angle": 210,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "label": "D",
           "angle": 90,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ]
     },
@@ -931,14 +935,16 @@
         {
           "angle": 270,
           "percent": 0.915,
-          "value": 70
+          "value": 70,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "angle": 90,
           "percent": 0.9,
-          "label": "D"
+          "label": "D",
+          "rotation": 30
         }
       ],
       "cities": [
@@ -1028,14 +1034,16 @@
         {
           "value": 20,
           "angle": 120,
-          "percent": 0.3
+          "percent": 0.3,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "label": "C",
           "angle": 120,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ]
     },
@@ -1067,14 +1075,16 @@
         {
           "angle": 210,
           "percent": 0.8,
-          "value": 40
+          "value": 40,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "label": "C",
           "angle": 150,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ]
     },
@@ -1084,14 +1094,16 @@
         {
           "angle": 210,
           "percent": 0.8,
-          "value": 60
+          "value": 60,
+          "rotation": 30
         }
       ],
       "labels": [
         {
           "label": "C",
           "angle": 90,
-          "percent": 0.8
+          "percent": 0.8,
+          "rotation": 30
         }
       ],
       "cities": [

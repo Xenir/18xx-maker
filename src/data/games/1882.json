@@ -1999,7 +1999,7 @@
       "labels": [
         {
           "label": "RE",
-          "angle": -20,
+          "angle": 150,
           "percent": 0.75
         }
       ],
@@ -2029,8 +2029,8 @@
       "labels": [
         {
           "label": "RE",
-          "angle": -30,
-          "percent": 0.75
+          "angle": 320,
+          "percent": 0.7
         }
       ],
       "values": [

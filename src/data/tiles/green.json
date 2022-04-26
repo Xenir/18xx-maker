@@ -8248,7 +8248,9 @@
     "color": "green",
     "values": [
       {
-        "value": 10
+        "value": 10,
+        "x": 0,
+        "y": 0
       }
     ],
     "towns": [
@@ -8643,7 +8645,7 @@
       {
         "label": "M",
         "angle": 90,
-        "percent": 0.8
+        "percent": 0.75
       }
     ],
     "values": [
@@ -8772,7 +8774,7 @@
         "label": "£",
         "angle": 270,
         "percent": 0.333,
-        "y": 50,
+        "y": 45,
         "fontSize": 30
       },
       {

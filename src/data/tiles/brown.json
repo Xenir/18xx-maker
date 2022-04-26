@@ -5035,7 +5035,9 @@
     "color": "brown",
     "values": [
       {
-        "value": 20
+        "value": 20,
+        "x": 0,
+        "y": 0
       }
     ],
     "towns": [
@@ -5744,7 +5746,7 @@
         "label": "£",
         "angle": 270,
         "percent": 0.333,
-        "y": 50,
+        "y": 45,
         "fontSize": 30
       },
       {
