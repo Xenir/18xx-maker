@@ -1637,7 +1637,7 @@
       "name": "OR1"
     },
     {
-      "color": "gray",
+      "color": "white",
       "name": "SR"
     }
   ],
@@ -1661,7 +1661,7 @@
     "display": {
       "par": {
         "x": 12,
-        "y": 5
+        "y": 4.4
       },
       "roundTracker": {
         "type": "col-reverse",
