@@ -2054,14 +2054,14 @@
           {
             "label": "C",
             "size": 25,
-            "angle": 240,
-            "percent": 0.75
+            "angle": 180,
+            "percent": 0.8
           }
         ],
         "values": [
           {
-            "angle": 90,
-            "percent": 0.55,
+            "angle": 180,
+            "percent": 0.3,
             "value": 10
           }
         ],

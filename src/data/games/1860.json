@@ -1023,7 +1023,7 @@
       },
       {
         "color": "plain",
-        "hexes": ["E3", "K7", "D8"]
+        "hexes": ["E3", "K7", "D8", "E11"]
       },
       {
         "color": "plain",
@@ -1577,6 +1577,10 @@
       {
         "color": "mountain",
         "coords": ["I11p2", "I11p3"]
+      },
+      {
+        "color": "mountain",
+        "coords": ["A5p3", "A5p4"]
       }
     ]
   }

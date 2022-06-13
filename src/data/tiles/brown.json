@@ -5269,8 +5269,8 @@
     "labels": [
       {
         "label": "N",
-        "angle": 210,
-        "percent": 0.95
+        "angle": 90,
+        "percent": 0.91
       }
     ],
     "cities": [
@@ -5376,7 +5376,7 @@
       {
         "label": "M",
         "angle": 90,
-        "percent": 0.9
+        "percent": 0.88
       }
     ],
     "towns": [
