@@ -2513,15 +2513,15 @@
         "color": "white",
         "names": [
           {
-            "name": "worth $0 the first time",
+            "name": "counts for $0",
             "angle": 180,
             "percent": 0.15
           },
           {
-            "name": "it is used before"
+            "name": " the first time it is used"
           },
           {
-            "name": "first 5T purchased",
+            "name": "prior to Phase 5",
             "percent": 0.15
           }
         ],
