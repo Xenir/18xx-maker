@@ -819,7 +819,7 @@
           {
             "y": -8,
             "name": "does not count as a stop",
-            "fontStyle": "Italic",
+            "fontStyle": "italic",
             "fontFamily": "display"
           }
         ],
@@ -1725,7 +1725,8 @@
         325,
         {
           "label": "350",
-          "legend": 3
+          "legend": 3,
+          "labelColor": "white"
         }
       ],
       [
