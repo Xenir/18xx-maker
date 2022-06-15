@@ -1809,18 +1809,14 @@
             "name": {
               "name": "Boulder",
               "reverse": true
-            },
-            "angle": 150,
-            "percent": 0.5
+            }
           }
         ],
-        "terrain": [
+        "icons": [
           {
-            "cost": 40,
-            "angle": 300,
-            "percent": 0.6,
-            "type": "mountain",
-            "size": "medium"
+            "angle": 180,
+            "percent": 0.667,
+            "type": "coal"
           }
         ],
         "hexes": ["D14"]
