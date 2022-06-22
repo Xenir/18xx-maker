@@ -834,6 +834,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 80,
             "percent": 0.75
           }
@@ -914,6 +915,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40,
             "angle": 180,
             "percent": 0.7
@@ -926,6 +928,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40
           }
         ],
@@ -979,6 +982,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40,
             "angle": 180,
             "percent": 0.6
@@ -1015,6 +1019,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40,
             "percent": 0.6
           }
@@ -1026,6 +1031,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 80
           }
         ],
@@ -1120,6 +1126,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40,
             "angle": 180,
             "percent": 0.6
@@ -1194,6 +1201,7 @@
         "terrain": [
           {
             "type": "mountain",
+            "size": "medium",
             "cost": 60
           }
         ],
@@ -1213,6 +1221,7 @@
         "terrain": [
           {
             "type": "water",
+            "size": "medium",
             "cost": 40,
             "angle": 180,
             "percent": 0.6
@@ -1256,6 +1265,7 @@
         "terrain": [
           {
             "type": "mountain",
+            "size": "medium",
             "cost": 60,
             "angle": 180,
             "percent": 0.6
@@ -1411,6 +1421,7 @@
         "terrain": [
           {
             "type": "mountain",
+            "size": "medium",
             "cost": 60,
             "percent": 0.75
           }
