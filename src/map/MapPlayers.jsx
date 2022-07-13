@@ -12,12 +12,14 @@ import { ReactComponent as certLimit } from "../images/icons/certificate.svg";
 import { ReactComponent as bank } from "../images/icons/university.svg";
 import { ReactComponent as number } from "../images/icons/user-friends.svg";
 import { ReactComponent as capital } from "../images/icons/coins.svg";
+import { ReactComponent as cubes } from "../images/icons/cube.svg";
 
 const icons = {
   certLimit,
   bank,
   number,
-  capital
+  capital,
+  cubes
 };
 
 const MapPlayers = ({players, hexWidth}) => {
@@ -126,14 +128,26 @@ const MapPlayers = ({players, hexWidth}) => {
           );
         };
 
-        return (
-          <g transform={`translate(${x} ${y})`}>
-            <Row {...{game, field: "number", row: 0}} />
-            <Row {...{game, field: "bank", currency: "bank", row: 1}} />
-            <Row {...{game, field: "capital", currency: "capital", row: 2}} />
-            <Row {...{game, field: "certLimit", row: 3}} />
-          </g>
-        );
+        if (game.players[0].cubes === undefined) {
+          return (
+            <g transform={`translate(${x} ${y})`}>
+              <Row {...{game, field: "number", row: 0}} />
+              <Row {...{game, field: "bank", currency: "bank", row: 1}} />
+              <Row {...{game, field: "capital", currency: "capital", row: 2}} />
+              <Row {...{game, field: "certLimit", row: 3}} />
+            </g>
+          );
+        } else {
+          return (
+            <g transform={`translate(${x} ${y})`}>
+              <Row {...{game, field: "number", row: 0}} />
+              <Row {...{game, field: "bank", currency: "bank", row: 1}} />
+              <Row {...{game, field: "capital", currency: "capital", row: 2}} />
+              <Row {...{game, field: "certLimit", row: 3}} />
+              <Row {...{game, field: "cubes", row: 4}} />
+            </g>
+          );
+        }
       }}
     </Color>
   );

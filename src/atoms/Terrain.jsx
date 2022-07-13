@@ -26,6 +26,9 @@ const Terrain = ({ type, size, cost, fontFamily, fontSize, color }) => {
   case "wheat":
     translate = -18;
     break;
+  case "tree":
+    translate = -14;
+    break;
   default:
     translate = -12;
     break;
