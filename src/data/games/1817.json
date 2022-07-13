@@ -449,14 +449,15 @@
         {
           "angle": 270,
           "percent": 0.9,
-          "value": 100
+          "value": 100,
+          "rotation": 60
         }
       ],
       "labels": [
         {
           "label": "NY",
-          "angle": 90,
-          "percent": 0.9
+          "angle": 15,
+          "percent": 0.84
         }
       ],
       "cities": [
@@ -642,6 +643,7 @@
           {
             "cost": 20,
             "type": "water",
+            "size": "medium",
             "angle": 345,
             "percent": 0.7
           }
@@ -740,19 +742,19 @@
           "revenues": [
             {
               "color": "yellow",
-              "cost": "20"
-            },
-            {
-              "color": "green",
               "cost": "30"
             },
             {
-              "color": "brown",
+              "color": "green",
               "cost": "50"
             },
             {
-              "color": "gray",
+              "color": "brown",
               "cost": "60"
+            },
+            {
+              "color": "gray",
+              "cost": "80"
             }
           ]
         },
@@ -781,6 +783,7 @@
           {
             "cost": 20,
             "type": "water",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -842,6 +845,7 @@
           {
             "cost": 15,
             "type": "mountain",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -851,8 +855,8 @@
         "color": "yellow",
         "labels": [
           {
-            "angle": 150,
-            "percent": 0.6,
+            "angle": 120,
+            "percent": 0.667,
             "label": "NY"
           }
         ],
@@ -860,8 +864,9 @@
           {
             "cost": 20,
             "type": "water",
-            "angle": 345,
-            "percent": 0.7
+            "size": "medium",
+            "angle": 315,
+            "percent": 0.75
           }
         ],
         "cities": [
@@ -876,6 +881,12 @@
         ],
         "values": [
           {
+            "angle": 180,
+            "percent": 0.84,
+            "value": 40
+          },
+          {
+            "percent": 0.84,
             "value": 40
           }
         ],
@@ -891,6 +902,13 @@
             "side": 6,
             "revenue": 1,
             "end": 0.5
+          }
+        ],
+        "names": [
+          {
+            "name": "New York",
+            "angle": 90,
+            "percent": 0.2
           }
         ],
         "hexes": ["E22"]
@@ -948,7 +966,8 @@
         "terrain": [
           {
             "cost": 10,
-            "type": "water",
+            "type": "river",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -1041,7 +1060,8 @@
         "terrain": [
           {
             "cost": 10,
-            "type": "water",
+            "type": "river",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -1059,7 +1079,8 @@
         "terrain": [
           {
             "cost": 10,
-            "type": "water",
+            "type": "river",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -1078,6 +1099,7 @@
           {
             "cost": 15,
             "type": "mountain",
+            "size": "medium",
             "percent": 0.7
           }
         ],
@@ -1110,19 +1132,19 @@
           "revenues": [
             {
               "color": "yellow",
-              "cost": "20"
-            },
-            {
-              "color": "green",
               "cost": "30"
             },
             {
-              "color": "brown",
+              "color": "green",
               "cost": "50"
             },
             {
-              "color": "gray",
+              "color": "brown",
               "cost": "60"
+            },
+            {
+              "color": "gray",
+              "cost": "80"
             }
           ]
         },
@@ -1180,7 +1202,8 @@
         "terrain": [
           {
             "cost": 15,
-            "type": "mountain"
+            "type": "mountain",
+            "size": "medium"
           }
         ],
         "hexes": [
@@ -1204,7 +1227,8 @@
         "terrain": [
           {
             "cost": 10,
-            "type": "water"
+            "type": "river",
+            "size": "medium"
           }
         ],
         "hexes": ["D13", "E12", "F11", "G4", "G10", "H7"]
@@ -1214,7 +1238,8 @@
         "terrain": [
           {
             "cost": 20,
-            "type": "water"
+            "type": "water",
+            "size": "medium"
           }
         ],
         "hexes": ["B9", "B27", "D25", "D27", "G20", "H17"]
