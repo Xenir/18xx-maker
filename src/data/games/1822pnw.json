@@ -1276,6 +1276,11 @@
             "type": "offboard"
           }
         ],
+        "icons": [
+          {
+            "type": "port"
+          }
+        ],
         "hexes": ["N9"]
       },
       {
