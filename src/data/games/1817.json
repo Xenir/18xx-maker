@@ -317,18 +317,16 @@
       "name": "OR1"
     },
     {
-      "color": "gray",
-      "name": "M&A",
-      "small": true
+      "color": "white",
+      "name": "MA1"
     },
     {
       "color": "white",
       "name": "OR2"
     },
     {
-      "color": "gray",
-      "name": "M&A",
-      "small": true
+      "color": "white",
+      "name": "MA2"
     }
   ],
   "turns": [],
@@ -1287,6 +1285,55 @@
           "I6",
           "I14"
         ]
+      },
+
+      {
+        "color": "white",
+        "names": [
+          {
+            "name": "export train",
+            "x": 6,
+            "y": 15
+          }
+        ],
+        "removeBorders": [1, 2, 3, 4, 5, 6],
+        "hexes": ["I27"]
+      },
+      {
+        "color": "white",
+        "names": [
+          {
+            "name": "export train",
+            "x": 15,
+            "y": 15
+          }
+        ],
+        "removeBorders": [1, 2, 3, 4, 5, 6],
+        "hexes": ["I24"]
+      },
+      {
+        "color": "white",
+        "names": [
+          {
+            "name": "set interest rate",
+            "x": -5,
+            "y": 35
+          }
+        ],
+        "removeBorders": [1, 2, 3, 4, 5, 6],
+        "hexes": ["H27"]
+      },
+      {
+        "color": "white",
+        "names": [
+          {
+            "name": "set interest rate",
+            "x": -7,
+            "y": -15
+          }
+        ],
+        "removeBorders": [1, 2, 3, 4, 5, 6],
+        "hexes": ["J26"]
       }
     ]
   }
