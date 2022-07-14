@@ -3169,7 +3169,9 @@
     "color": "yellow",
     "values": [
       {
-        "value": 20
+        "value": 20,
+        "angle": 0,
+        "percent": 0
       }
     ],
     "centerTowns": [
@@ -3213,7 +3215,7 @@
     "rotations": 3,
     "values": [
       {
-        "angle": 90,
+        "angle": 270,
         "percent": 0.5,
         "value": 20
       }

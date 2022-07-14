@@ -344,70 +344,9 @@
       ]
     },
     "798": 3,
-    "8850": {
-      "quantity": 6,
-      "color": "yellow",
-      "values": [
-        {
-          "value": 20
-        }
-      ],
-      "centerTowns": [
-        {
-          "angle": 30,
-          "percent": 0.57735,
-          "rotation": -60
-        }
-      ],
-      "track": [
-        {
-          "type": "sharp",
-          "side": 1
-        }
-      ]
-    },
-    "8851": {
-      "quantity": 8,
-      "color": "yellow",
-      "values": [
-        {
-          "angle": -120,
-          "percent": 0.2,
-          "value": 20
-        }
-      ],
-      "centerTowns": [
-        {
-          "angle": 60,
-          "percent": 0.28,
-          "rotate": -30
-        }
-      ],
-      "track": [
-        {
-          "type": "gentle",
-          "side": 1
-        }
-      ]
-    },
-    "8852": {
-      "quantity": 12,
-      "color": "yellow",
-      "rotations": 3,
-      "values": [
-        {
-          "x": 35,
-          "value": 20
-        }
-      ],
-      "centerTowns": [{}],
-      "track": [
-        {
-          "type": "straight",
-          "side": 1
-        }
-      ]
-    },
+    "8850": 6,
+    "8851": 8,
+    "8852": 12,
     "53Y": 4,
     "61Y": 3,
     "891Y": 3
@@ -1039,19 +978,18 @@
             "fontSize": 14,
             "name": "Midlands"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "40"
             },
             {
-              "color": "green",
-              "cost": "C 90"
+              "color": "xxpaper_blue",
+              "cost": "90"
             },
             {
-              "color": "brown",
-              "cost": "E 140"
+              "color": "xxpaper_red",
+              "cost": "140"
             }
           ]
         },
@@ -1096,19 +1034,18 @@
             "fontSize": 14,
             "name": "The West"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "70"
             },
             {
-              "color": "green",
-              "cost": "C 100"
+              "color": "xxpaper_blue",
+              "cost": "100"
             },
             {
-              "color": "brown",
-              "cost": "E 120"
+              "color": "xxpaper_red",
+              "cost": "120"
             }
           ]
         },
@@ -1266,19 +1203,18 @@
             "fontSize": 14,
             "name": "King's Lynn Port"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "80"
             },
             {
-              "color": "green",
-              "cost": "C 90"
+              "color": "xxpaper_blue",
+              "cost": "90"
             },
             {
-              "color": "brown",
-              "cost": "E 100"
+              "color": "xxpaper_red",
+              "cost": "100"
             }
           ]
         },
@@ -1383,19 +1319,18 @@
             "fontSize": 14,
             "name": "London"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "100"
             },
             {
-              "color": "green",
-              "cost": "C 150"
+              "color": "xxpaper_blue",
+              "cost": "150"
             },
             {
-              "color": "brown",
-              "cost": "E 200"
+              "color": "xxpaper_red",
+              "cost": "200"
             }
           ]
         },
@@ -1529,19 +1464,18 @@
             "fontSize": 14,
             "name": "Port of Wells"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "80"
             },
             {
-              "color": "green",
-              "cost": "C 90"
+              "color": "xxpaper_blue",
+              "cost": "90"
             },
             {
-              "color": "brown",
-              "cost": "E 100"
+              "color": "xxpaper_red",
+              "cost": "100"
             }
           ]
         },
@@ -1775,19 +1709,18 @@
             "fontSize": 14,
             "name": "Holland"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "70"
             },
             {
-              "color": "green",
-              "cost": "C 100"
+              "color": "xxpaper_blue",
+              "cost": "100"
             },
             {
-              "color": "brown",
-              "cost": "E 130"
+              "color": "xxpaper_red",
+              "cost": "130"
             }
           ]
         },
@@ -1801,19 +1734,18 @@
             "fontSize": 14,
             "name": "Cromer Port"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "80"
             },
             {
-              "color": "green",
-              "cost": "C 90"
+              "color": "xxpaper_blue",
+              "cost": "90"
             },
             {
-              "color": "brown",
-              "cost": "E 100"
+              "color": "xxpaper_red",
+              "cost": "100"
             }
           ]
         },
@@ -1953,19 +1885,18 @@
             "fontSize": 14,
             "name": "Port of Lowestoft"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "60"
             },
             {
-              "color": "green",
-              "cost": "C 90"
+              "color": "xxpaper_blue",
+              "cost": "90"
             },
             {
-              "color": "brown",
-              "cost": "E 120"
+              "color": "xxpaper_red",
+              "cost": "120"
             }
           ]
         },
@@ -1997,19 +1928,18 @@
             "fontSize": 14,
             "name": "Denmark"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "70"
             },
             {
-              "color": "green",
-              "cost": "C 100"
+              "color": "xxpaper_blue",
+              "cost": "100"
             },
             {
-              "color": "brown",
-              "cost": "E 130"
+              "color": "xxpaper_red",
+              "cost": "130"
             }
           ]
         },
@@ -2026,22 +1956,21 @@
         ],
         "offBoardRevenue": {
           "name": {
-            "fontSize": 14,
+            "fontSize": 12,
             "name": "Great Yarmouth Port"
           },
-          "rows": 2,
           "revenues": [
             {
               "color": "yellow",
               "cost": "80"
             },
             {
-              "color": "green",
-              "cost": "C 100"
+              "color": "xxpaper_blue",
+              "cost": "100"
             },
             {
-              "color": "brown",
-              "cost": "E 120"
+              "color": "xxpaper_red",
+              "cost": "120"
             }
           ]
         },
