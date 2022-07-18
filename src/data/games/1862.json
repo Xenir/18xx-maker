@@ -1,6 +1,6 @@
 {
   "info": {
-    "title": "1862",
+    "title": "1862EA",
     "subtitle": "Railway Mania in the Eastern Counties",
     "designer": "Mike Hutton",
     "publisher": "gmt",
@@ -8,9 +8,10 @@
     "orientation": "horizontal",
     "titleX": 840,
     "titleY": -120,
-    "titleSize": 48,
+    "titleSize": 60,
     "subtitleSize": 18,
-    "designerSize": 12
+    "designerSize": 14,
+    "currency": "£#"
   },
   "links": {
     "bgg": "https://boardgamegeek.com/boardgame/66837/1862-railway-mania-eastern-counties",
@@ -239,6 +240,61 @@
       "fontSize": 18,
       "bar": "_red",
       "barHeight": 25
+    }
+  ],
+  "rounds": [
+    {
+      "name": "PR",
+      "color": "white"
+    },
+    {
+      "name": "SR",
+      "color": "white"
+    },
+    {
+      "name": "OR1",
+      "color": "yellow"
+    },
+    {
+      "name": "OR2",
+      "color": "green"
+    },
+    {
+      "name": "OR3",
+      "color": "brown"
+    }
+  ],
+  "bank": 15000,
+  "players": [
+    {
+      "number": 3,
+      "certLimit": "18",
+      "capital": 800
+    },
+    {
+      "number": 4,
+      "certLimit": "13",
+      "capital": 600
+    },
+    {
+      "number": 5,
+      "certLimit": "11",
+      "capital": 480
+    },
+    {
+      "number": 6,
+      "certLimit": "10",
+      "capital": 400
+    },
+    {
+      "number": 7,
+      "certLimit": "9",
+      "capital": 345
+    },
+    {
+      "number": 8,
+      "certLimit": "8",
+      "capital": 300
     }
   ],
   "tiles": {
@@ -933,6 +989,15 @@
     ]
   },
   "map": {
+    "roundTracker": {
+      "type": "row",
+      "x": 50,
+      "y": 0
+    },
+    "players": {
+      "x": 820,
+      "y": 1240
+    },
     "hexes": [
       {
         "color": "offboard",
@@ -2007,6 +2072,21 @@
         ],
         "removeBorders": [2, 4],
         "hexes": ["I9"]
+      },
+      {
+        "color": "white",
+        "removeBorders": [2, 3, 4, 5],
+        "names": [
+          {
+            "name": "an additional PR",
+            "y": 6
+          },
+          {
+            "name": "in Round 1",
+            "y": 14
+          }
+        ],
+        "hexes": ["A1"]
       }
     ],
     "borders": [
