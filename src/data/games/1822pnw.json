@@ -232,7 +232,181 @@
         }
       ]
     },
-    "455": 2
+    "455": 2,
+
+    "PNW1": {
+      "color": "water",
+      "track": [
+        {
+          "type": "straight",
+          "side": 1
+        }
+      ],
+      "values": [
+        {
+          "x": 40,
+          "value": -10,
+          "textColor": "red",
+          "outerBorderColor": "red"
+        }
+      ]
+    },
+    "PNW2": {
+      "color": "water",
+      "track": [
+        {
+          "type": "gentle",
+          "side": 1
+        }
+      ],
+      "values": [
+        {
+          "angle": 240,
+          "percent": 0.3,
+          "value": -10,
+          "textColor": "red",
+          "outerBorderColor": "red"
+        }
+      ]
+    },
+    "PNW3": {
+      "color": "gray",
+      "centerTowns": [{}],
+      "values": [
+        {
+          "value": 30,
+          "angle": 210,
+          "percent": 0.8
+        }
+      ],
+      "track": [
+        {
+          "side": 1
+        },
+        {
+          "side": 2
+        },
+        {
+          "side": 3
+        },
+        {
+          "side": 4
+        },
+        {
+          "side": 5
+        },
+        {
+          "side": 6
+        }
+      ]
+    },
+    "PNW4": {
+      "color": "gray",
+      "values": {
+        "angle": 210,
+        "percent": 0.8,
+        "value": 30
+      },
+      "cities": [
+        {
+          "icons": ["coal"]
+        }
+      ],
+      "track": [
+        {
+          "type": "straight"
+        }
+      ],
+      "terrain": [
+        {
+          "type": "mountain",
+          "cost": 75,
+          "size": "medium",
+          "angle": 90,
+          "percent": 0.75
+        }
+      ]
+    },
+    "PNW5": {
+      "color": "gray",
+      "values": {
+        "angle": 210,
+        "percent": 0.8,
+        "value": 50
+      },
+      "cities": [
+        {
+          "icons": ["coal"]
+        }
+      ],
+      "track": [
+        {
+          "type": "straight"
+        },
+        {
+          "type": "bent",
+          "side": 4
+        }
+      ]
+    },
+    "PNW6": {
+      "color": "water",
+      "icons": [
+        {
+          "type": "port"
+        }
+      ],
+      "track": [
+        {
+          "type": "offboard"
+        }
+      ],
+      "offBoardRevenue": {
+        "angle": 180,
+        "percent": 0.5,
+        "revenues": [
+          {
+            "color": "yellow",
+            "cost": 30
+          },
+          {
+            "color": "green",
+            "cost": 40
+          }
+        ]
+      }
+    },
+    "PNW7": {
+      "color": "water",
+      "icons": [
+        {
+          "type": "port"
+        }
+      ],
+      "track": [
+        {
+          "type": "offboard"
+        }
+      ],
+      "offBoardRevenue": {
+        "angle": 180,
+        "percent": 0.5,
+        "revenues": [
+          {
+            "color": "green",
+            "cost": 40
+          },
+          {
+            "color": "brown",
+            "cost": 50
+          },
+          {
+            "color": "gray",
+            "cost": 60
+          }
+        ]
+      }
+    }
   },
   "map": {
     "roundTracker": {
