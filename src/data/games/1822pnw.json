@@ -426,7 +426,13 @@
             "name": {
               "name": "Vancouver"
             },
-            "companies": [{ "label": "1" }]
+            "companies": [
+              {
+                "label": "1",
+                "color": "red",
+                "labelColor": "white"
+              }
+            ]
           }
         ],
         "values": [
@@ -764,7 +770,12 @@
             "name": {
               "name": "Newport"
             },
-            "companies": [{ "label": "5" }]
+            "companies": [
+              {
+                "label": "5",
+                "color": "light_blue"
+              }
+            ]
           }
         ],
         "hexes": ["D23"]
@@ -940,7 +951,12 @@
               "name": "Spokane",
               "rotation": 90
             },
-            "companies": [{ "label": "7" }]
+            "companies": [
+              {
+                "label": "7",
+                "color": "orange"
+              }
+            ]
           }
         ],
         "offBoardRevenue": {
@@ -1114,7 +1130,13 @@
               "name": "Seattle",
               "offset": 45
             },
-            "companies": [{ "label": "8" }]
+            "companies": [
+              {
+                "label": "8",
+                "color": "green",
+                "labelColor": "white"
+              }
+            ]
           }
         ],
         "values": [
@@ -1515,7 +1537,11 @@
         "towns": [
           {
             "angle": 240,
-            "rotation": 330
+            "rotation": 330,
+            "name": {
+              "name": "Ocean Park",
+              "rotation": 270
+            }
           }
         ],
         "track": [
@@ -1525,8 +1551,8 @@
         ],
         "values": [
           {
-            "angle": 150,
-            "percent": 0.4,
+            "angle": 240,
+            "percent": 0.5,
             "value": 10
           }
         ],
@@ -1808,10 +1834,14 @@
             "percent": 0.32,
             "companies": [
               {
-                "label": "17"
+                "label": "17",
+                "color": "brown",
+                "labelColor": "white"
               },
               {
-                "label": "18"
+                "label": "18",
+                "color": "blue",
+                "labelColor": "white"
               }
             ]
           }
@@ -1974,7 +2004,13 @@
             "name": {
               "name": "Wallula"
             },
-            "companies": [{ "label": "20" }]
+            "companies": [
+              {
+                "label": "20",
+                "color": "black",
+                "labelColor": "white"
+              }
+            ]
           }
         ],
         "terrain": [
