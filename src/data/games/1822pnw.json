@@ -425,7 +425,8 @@
           {
             "name": {
               "name": "Vancouver"
-            }
+            },
+            "companies": [{ "label": "1" }]
           }
         ],
         "values": [
@@ -520,6 +521,16 @@
             "type": "offboard"
           }
         ],
+        "tokens": [
+          {
+            "label": "CPR",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 180,
+            "color": "red",
+            "labelColor": "white"
+          }
+        ],
         "hexes": ["A22"]
       },
 
@@ -560,7 +571,8 @@
           {
             "name": {
               "name": "Republic"
-            }
+            },
+            "companies": [{ "label": "2" }]
           }
         ],
         "hexes": ["B19"]
@@ -577,7 +589,13 @@
             "outside": true,
             "name": {
               "name": "Calgary"
-            }
+            },
+            "companies": [
+              {
+                "label": "A",
+                "fontSize": 25.6
+              }
+            ]
           }
         ],
         "removeBorders": [2],
@@ -661,7 +679,8 @@
             "name": {
               "name": "Bellingham",
               "reverse": true
-            }
+            },
+            "companies": [{ "label": "3" }]
           }
         ],
         "values": [
@@ -687,6 +706,16 @@
           },
           {
             "side": 4
+          }
+        ],
+        "tokens": [
+          {
+            "label": "GNR",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 300,
+            "color": "light_blue",
+            "labelColor": "black"
           }
         ],
         "hexes": ["D11"]
@@ -720,7 +749,8 @@
           {
             "name": {
               "name": "Brewster"
-            }
+            },
+            "companies": [{ "label": "4" }]
           }
         ],
         "hexes": ["D19"]
@@ -733,7 +763,8 @@
           {
             "name": {
               "name": "Newport"
-            }
+            },
+            "companies": [{ "label": "5" }]
           }
         ],
         "hexes": ["D23"]
@@ -845,7 +876,7 @@
         "centerTowns": [
           {
             "name": {
-              "name": "XXXPlaceholderXXX"
+              "name": "Port Angeles"
             }
           }
         ],
@@ -858,7 +889,8 @@
             "name": {
               "name": "Port Townsend",
               "rotation": 30
-            }
+            },
+            "companies": [{ "label": "6" }]
           }
         ],
         "track": [
@@ -907,7 +939,8 @@
             "name": {
               "name": "Spokane",
               "rotation": 90
-            }
+            },
+            "companies": [{ "label": "7" }]
           }
         ],
         "offBoardRevenue": {
@@ -945,6 +978,16 @@
           {
             "side": 6,
             "type": "offboard"
+          }
+        ],
+        "tokens": [
+          {
+            "label": "SPS",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 0,
+            "color": "brown",
+            "labelColor": "white"
           }
         ],
         "hexes": ["F23"]
@@ -1070,7 +1113,8 @@
             "name": {
               "name": "Seattle",
               "offset": 45
-            }
+            },
+            "companies": [{ "label": "8" }]
           }
         ],
         "values": [
@@ -1100,6 +1144,16 @@
             "percent": 0.75
           }
         ],
+        "tokens": [
+          {
+            "label": "CMPS",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 120,
+            "color": "orange",
+            "labelColor": "black"
+          }
+        ],
         "hexes": ["H11"]
       },
       {
@@ -1115,7 +1169,8 @@
             "name": {
               "name": "Leavenworth",
               "reverse": true
-            }
+            },
+            "companies": [{ "label": "9" }]
           }
         ],
         "towns": [
@@ -1215,7 +1270,16 @@
             "rotation": 30,
             "name": {
               "name": "Tacoma"
-            }
+            },
+            "companies": [
+              {
+                "label": "10"
+              },
+              {
+                "label": "B",
+                "fontSize": 25.6
+              }
+            ]
           }
         ],
         "track": [
@@ -1260,6 +1324,16 @@
             }
           ]
         },
+        "tokens": [
+          {
+            "label": "NP",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 120,
+            "color": "black",
+            "labelColor": "white"
+          }
+        ],
         "hexes": ["I12"]
       },
       {
@@ -1286,7 +1360,8 @@
           {
             "name": {
               "name": "Aberdeen"
-            }
+            },
+            "companies": [{ "label": "11" }]
           }
         ],
         "hexes": ["J5"]
@@ -1385,7 +1460,8 @@
           {
             "name": {
               "name": "Sprague"
-            }
+            },
+            "companies": [{ "label": "12" }]
           }
         ],
         "hexes": ["J23"]
@@ -1498,7 +1574,8 @@
           {
             "name": {
               "name": "Yakima"
-            }
+            },
+            "companies": [{ "label": "13" }]
           }
         ],
         "hexes": ["L19"]
@@ -1518,7 +1595,8 @@
           {
             "name": {
               "name": "Lewiston Junction"
-            }
+            },
+            "companies": [{ "label": "14" }]
           }
         ],
         "hexes": ["L23"]
@@ -1544,7 +1622,8 @@
           {
             "name": {
               "name": "Ilwaco"
-            }
+            },
+            "companies": [{ "label": "15" }]
           }
         ],
         "hexes": ["M4"]
@@ -1603,7 +1682,8 @@
           {
             "name": {
               "name": "Astoria"
-            }
+            },
+            "companies": [{ "label": "16" }]
           }
         ],
         "hexes": ["N5"]
@@ -1691,6 +1771,16 @@
           ]
         },
         "removeBorders": [6],
+        "tokens": [
+          {
+            "label": "SWW",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 180,
+            "color": "green",
+            "labelColor": "white"
+          }
+        ],
         "hexes": ["N23"]
       },
 
@@ -1715,7 +1805,15 @@
             "extend": "right",
             "rotation": 60,
             "angle": 330,
-            "percent": 0.32
+            "percent": 0.32,
+            "companies": [
+              {
+                "label": "17"
+              },
+              {
+                "label": "18"
+              }
+            ]
           }
         ],
         "track": [
@@ -1749,7 +1847,13 @@
             "name": {
               "name": "Vancouver",
               "reverse": true
-            }
+            },
+            "companies": [
+              {
+                "label": "A",
+                "fontSize": 25.6
+              }
+            ]
           }
         ],
         "track": [
@@ -1815,7 +1919,8 @@
             "percent": 0.45,
             "name": {
               "name": "Stevenson"
-            }
+            },
+            "companies": [{ "label": "19" }]
           },
           {
             "angle": 0,
@@ -1868,7 +1973,8 @@
           {
             "name": {
               "name": "Wallula"
-            }
+            },
+            "companies": [{ "label": "20" }]
           }
         ],
         "terrain": [
@@ -1878,6 +1984,16 @@
             "cost": 20,
             "angle": 0,
             "percent": 0.667
+          }
+        ],
+        "tokens": [
+          {
+            "label": "ORNC",
+            "width": 15,
+            "percent": 0.85,
+            "angle": 120,
+            "color": "blue",
+            "labelColor": "white"
           }
         ],
         "hexes": ["O20"]
@@ -1972,7 +2088,8 @@
           {
             "name": {
               "name": "The Dalles"
-            }
+            },
+            "companies": [{ "label": "21" }]
           }
         ],
         "hexes": ["P17"]
