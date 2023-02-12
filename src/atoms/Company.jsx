@@ -1,8 +1,8 @@
 import React from "react";
 import Color from "../util/Color";
 
-const Company = ({ label, reverse, bottom, left, right, radius, color }) => {
-  let size = 13;
+const Company = ({ label, reverse, bottom, left, right, radius, color, fontSize }) => {
+  let size = fontSize || 13;
   radius = radius || 6;
 
   let y = bottom ? radius : -radius;
