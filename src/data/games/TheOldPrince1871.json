@@ -1,10 +1,11 @@
 {
   "info": {
-    "title": "1871: The Old Prince",
+    "title": "1871",
+    "subtitle": "The Old Prince",
     "designer": "Lucas Boyd",
     "background": "shortline",
     "orientation": "horizontal",
-    "titleY": 1780,
+    "titleY": 1680,
     "titleX": 60,
     "titleSize": 140,
     "subtitleSize": 80,
@@ -998,12 +999,12 @@
     },
     "players": {
       "x": 60,
-      "y": 1630
+      "y": 1530
     },
     "roundTracker": {
       "type": "row-reverse",
       "x": 50,
-      "y": 1760
+      "y": 1660
     },
     "hexes": [
       {
