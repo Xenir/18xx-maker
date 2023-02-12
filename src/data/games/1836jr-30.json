@@ -58,38 +58,38 @@
   "companies": [
     {
       "name": "Chemins de Fer de L'État Belge",
-      "abbrev": "B",
+      "abbrev": "NYC",
       "color": "black",
       "tokens": "four"
     },
     {
       "name": "Grande Compagnie du Luxembourg",
-      "abbrev": "GCL",
+      "abbrev": "PRR",
       "color": "green",
       "tokens": "four-cost"
     },
     {
       "name": "Chemin de Fer du Nord",
-      "abbrev": "Nord",
+      "abbrev": "BO",
       "color": "blue",
       "tokens": "three"
     },
     {
       "name": "Noord-Brabantsch-Duitsche Spoorweg-Maatschappij",
-      "abbrev": "NBDS",
+      "abbrev": "Erie",
       "color": "yellow",
       "tokens": "three-cost"
     },
     {
       "name": "Hollandsche IJzeren Spoorweg Maatschappij",
-      "abbrev": "HSM",
+      "abbrev": "NYNH",
       "color": "orange",
       "tokens": "two"
     },
     {
       "name": "Noord-Friesche Locaal",
-      "abbrev": "NFL",
-      "color": "brightGreen",
+      "abbrev": "BM",
+      "color": "brown",
       "tokens": "two"
     }
   ],
@@ -777,7 +777,7 @@
             "name": {
               "name": "Leeuwarden"
             },
-            "companies": ["NFL"]
+            "companies": ["BM"]
           }
         ],
         "hexes": ["A9"]
@@ -896,7 +896,7 @@
             "name": {
               "name": "Amsterdam"
             },
-            "companies": ["HSM"]
+            "companies": ["NYNH"]
           }
         ],
         "labels": [
@@ -985,7 +985,7 @@
             "size": "medium",
             "cost": 40,
             "angle": 180,
-            "percent": 0.6
+            "percent": 0.7
           }
         ],
         "cities": [
@@ -999,7 +999,7 @@
           {
             "angle": 295,
             "percent": 0.6,
-            "companies": ["NBDS"],
+            "companies": ["Erie"],
             "name": {
               "name": "Nijmegen"
             }
@@ -1093,7 +1093,7 @@
           {
             "angle": 150,
             "percent": 0.333,
-            "companies": ["B"],
+            "companies": ["NYC"],
             "name": {
               "name": "Brussels",
               "offset": 42
@@ -1174,7 +1174,7 @@
           {
             "angle": 330,
             "percent": 0.333,
-            "companies": ["Nord"],
+            "companies": ["BO"],
             "name": {
               "name": "Lille",
               "offset": 42
@@ -1211,7 +1211,7 @@
         "color": "plain",
         "cities": [
           {
-            "companies": ["GCL"],
+            "companies": ["PRR"],
             "name": {
               "reverse": true,
               "name": "Namur"

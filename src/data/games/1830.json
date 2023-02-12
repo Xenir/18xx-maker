@@ -96,7 +96,7 @@
     },
     {
       "name": "Erie Railroad",
-      "abbrev": "ERIE",
+      "abbrev": "Erie",
       "logo": "1830/ERIE",
       "color": "yellow",
       "tokens": "three"
@@ -1196,7 +1196,7 @@
         ],
         "tokens": [
           {
-            "company": "ERIE",
+            "company": "Erie",
             "width": 20,
             "angle": 180,
             "percent": 0.6
