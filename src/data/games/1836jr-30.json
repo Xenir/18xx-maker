@@ -755,6 +755,7 @@
     "70": 1
   },
   "map": {
+    "players": { "x": 60, "y": 230 },
     "hexes": [
       {
         "color": "gray",
